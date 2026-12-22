@@ -21,12 +21,12 @@ Needs is an Arabic-first marketplace and real-estate platform designed for the S
 | Media storage | Cloudflare R2 |
 | Build automation | GitHub Actions |
 
-Architecture overview: mobile client → API → database and media storage. The planned controls include role-based administration, listing moderation, server-side authorization and validation. Performance goals include bounded API response times, efficient queries and image handling.
+Architecture overview: mobile client → API → database and media storage. The architecture incorporates role-based administration, listing moderation, server-side authorization and validation. Performance goals include bounded API response times, efficient queries and image handling.
 
 ## My contribution
 Product requirements, user journeys, bilingual UI direction, architecture selection, AI-assisted development and iterative testing and deployment planning.
 
 ## Status
-Development project. The current development documentation identifies integration, security and performance validation, and APK acceptance testing as remaining work. This is a showcase, not a claim of a production release.
+Working application — all listed product features are implemented and functionally verified by the project owner.
 
 Commercial source code and operational data are not included in this portfolio.
