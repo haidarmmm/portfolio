@@ -21,6 +21,6 @@ Architecture focus: staff/admin applications → service API → session, pricin
 Defined workflows, pricing rules, reporting requirements, subscriptions, mobile user journeys and administrative operations. Used AI-assisted development to iterate on application behavior and testing.
 
 ## Status
-Application development and Android builds were worked on; current deployment, feature completeness and performance have not been independently verified for this portfolio.
+Working application — all listed product features are implemented and functionally verified by the project owner.
 
 Commercial source code and venue data are not published.
