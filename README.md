@@ -15,7 +15,7 @@ I work across IT infrastructure, cybersecurity, ERP and AI-assisted product deve
 | SpendSense AI | Personal expense tracking, budget monitoring and intelligent spending insights | Public demo | [Case study](projects/spendsense-ai.md) · [Repository](https://github.com/haidarmmm/spendsense-ai) |
 | App Builder Pro Max | Reusable AI coding-agent skill | Published (MIT) | [Open-source repository](https://github.com/haidarmmm/app-builder-pro-max) |
 | Copywriter Pro Max | Personalized, multilingual AI copywriting and editorial review | Published (MIT) | [Open-source repository](https://github.com/haidarmmm/copywriter-pro-max) |
-| CV Builder Pro Max | ATS-friendly CV creation, job matching, career document management and professional export | Published (MIT) | [Open-source repository](https://github.com/haidarmmm/cv-builder-pro-max) |
+| ATS CV Builder | ATS-friendly CV creation, job matching, career document management and professional export | Published (MIT) | [Open-source repository](https://github.com/haidarmmm/ats-cv-builder) |
 
 ## Technical focus
 - Product architecture and application workflows
@@ -29,6 +29,6 @@ I work across IT infrastructure, cybersecurity, ERP and AI-assisted product deve
 ## Publication policy
 This repository contains commercial and AI engineering project case studies rather than full product source code. The four commercial applications are working, with all listed features implemented and functionally verified by the project owner. No production credentials, confidential customer information, or medical records are included.
 
-App Builder Pro Max, Copywriter Pro Max and CV Builder Pro Max are released separately under the MIT license. The SpendSense AI public analytics demo is MIT-licensed.
+App Builder Pro Max, Copywriter Pro Max and ATS CV Builder are released separately under the MIT license. The SpendSense AI public analytics demo is MIT-licensed.
 
 [GitHub profile](https://github.com/haidarmmm)
